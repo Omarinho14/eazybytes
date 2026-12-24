@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Dienstleistungen · Lo Speziale</title>
   <meta name="description" content="Steinofenpizza, hausgemachte Pizzaspezialitäten, Lieferung und Abholung bei Lo Speziale in Wien.">
-  <meta name="theme-color" content="#431918">
+  <meta name="theme-color" content="#641F25">
   <meta property="og:locale" content="de_AT">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Lo Speziale Osteria Pizzeria">
@@ -13,6 +13,8 @@
   <meta property="og:description" content="Steinofenpizza, hausgemachte Pizzaspezialitäten, Lieferung und Abholung bei Lo Speziale in Wien.">
   <meta property="og:image" content="assets/img/ofen.jpeg">
   <link rel="icon" href="assets/favicon.ico">
+  <link rel="preload" href="assets/fonts/Tinos-Bold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/fonts/Inter-Regular.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="css/styles.css">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Restaurant", "name": "Lo Speziale", "alternateName": "Lo Speziale Osteria Pizzeria", "servesCuisine": ["Italienisch", "Pizza"], "foundingDate": "1988", "telephone": "+43 1 545 15 33", "email": "lo.speziale.osteria1@gmail.com", "url": "https://www.lospezialepizzeria.at/", "image": "assets/logo.jpeg", "address": {"@type": "PostalAddress", "streetAddress": "Arbeitergasse 39", "postalCode": "1050", "addressLocality": "Wien", "addressCountry": "AT"}, "openingHoursSpecification": {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "11:00", "closes": "22:00"}}</script>
 </head>
@@ -31,7 +33,8 @@
         <span></span>
       </button>
       <nav class="site-nav" id="hauptnavigation" aria-label="Hauptnavigation">
-        <a href="index.html">Start</a><a href="dienstleistungen.html" aria-current="page">Dienstleistungen</a><a href="speisekarte.html">Speisekarte</a><a href="galerie.html">Galerie</a><a href="ueber-uns.html">Über uns</a><a href="kontakt.html">Kontakt</a>
+        <a href="index.html">Start</a><a href="speisekarte.html">Speisekarte</a><a href="ueber-uns.html">Über uns</a><a href="kontakt.html">Kontakt</a><a href="dienstleistungen.html" aria-current="page">Dienstleistungen</a><a href="galerie.html">Galerie</a>
+        <a class="btn btn-bordeaux" href="index.html#reservieren">Tisch reservieren</a>
       </nav>
     </div>
   </header>
@@ -40,13 +43,13 @@
     <section class="page-hero">
       <div class="wrap">
         <h1>Leistungen</h1>
-        <p>In unserer Pizzeria backen wir traditionelle und kreative Pizzen aus frischen, hochwertigen Zutaten. Gerne bieten wir auch Bestellungen zum Mitnehmen und einen schnellen Lieferservice an.</p>
+        <p>In unserer Pizzeria backen wir traditionelle und kreative Pizzen aus frischen, hochwertigen Zutaten. Ob klassische Margherita, herzhafte Spezialitäten oder individuelle Wunschpizza – bei uns findet jeder seinen Favoriten. Gerne bieten wir auch Bestellungen zum Mitnehmen und einen schnellen Lieferservice an.</p>
       </div>
     </section>
     <section class="section">
       <div class="wrap">
-        <img src="assets/img/pizzaiolo.jpeg" alt="Küchenbereich von Lo Speziale" style="width:100%;max-height:340px;object-fit:cover;border-radius:22px" loading="lazy">
-        <div class="grid-3" style="margin-top:1.5rem">
+        <img class="page-banner" src="assets/img/galerie-08.jpeg" alt="Pizzaiolo am Holzofen von Lo Speziale" width="1600" height="1066" loading="lazy">
+        <div class="grid-3 actions-spaced">
           <article class="info-card">
             <h3>Frische Steinofenpizza</h3>
             <p>Unsere frische Steinofenpizza überzeugt mit knusprigem Boden, aromatischer Tomatensauce und sorgfältig ausgewählten, hochwertigen Zutaten.</p>
@@ -60,10 +63,10 @@
             <p>Wir bieten Ihnen frische Pizza zur schnellen Lieferung nach Hause oder zur bequemen Abholung direkt bei uns an.</p>
           </article>
         </div>
-        <div class="actions" style="margin-top:1.5rem">
-          <a class="btn btn-wine" href="speisekarte.html">Speisekarte</a>
-          <a class="btn btn-outline" href="tel:+4315451533">Anrufen</a>
-          <a class="btn btn-outline" href="https://wa.me/436763368510">WhatsApp-Bestellung</a>
+        <div class="actions actions-spaced">
+          <a class="btn btn-bordeaux" href="speisekarte.html">Speisekarte</a>
+          <a class="btn btn-line" href="tel:+4315451533">Anrufen</a>
+          <a class="btn btn-line" href="https://wa.me/436763368510">WhatsApp-Bestellung</a>
         </div>
       </div>
     </section>
@@ -96,9 +99,6 @@
           <li><a href="datenschutz.html">Datenschutz</a></li>
         </ul>
       </div>
-    </div>
-    <div class="wrap credit">
-      Bilder bereitgestellt von <a href="https://pexels.com">Pexels</a>
     </div>
   </footer>
   <div class="callbar">

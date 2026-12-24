@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Speisekarte · Lo Speziale</title>
   <meta name="description" content="Speisekarte von Lo Speziale: Antipasti, Pasta, Pizza, Fleisch, Nachspeisen und Getränke. Alle Preise in Euro inkl. MwSt.">
-  <meta name="theme-color" content="#431918">
+  <meta name="theme-color" content="#641F25">
   <meta property="og:locale" content="de_AT">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Lo Speziale Osteria Pizzeria">
@@ -13,6 +13,8 @@
   <meta property="og:description" content="Speisekarte von Lo Speziale: Antipasti, Pasta, Pizza, Fleisch, Nachspeisen und Getränke. Alle Preise in Euro inkl. MwSt.">
   <meta property="og:image" content="assets/img/ofen.jpeg">
   <link rel="icon" href="assets/favicon.ico">
+  <link rel="preload" href="assets/fonts/Tinos-Bold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/fonts/Inter-Regular.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="css/styles.css">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Restaurant", "name": "Lo Speziale", "alternateName": "Lo Speziale Osteria Pizzeria", "servesCuisine": ["Italienisch", "Pizza"], "foundingDate": "1988", "telephone": "+43 1 545 15 33", "email": "lo.speziale.osteria1@gmail.com", "url": "https://www.lospezialepizzeria.at/", "image": "assets/logo.jpeg", "address": {"@type": "PostalAddress", "streetAddress": "Arbeitergasse 39", "postalCode": "1050", "addressLocality": "Wien", "addressCountry": "AT"}, "openingHoursSpecification": {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "11:00", "closes": "22:00"}}</script>
 </head>
@@ -31,7 +33,8 @@
         <span></span>
       </button>
       <nav class="site-nav" id="hauptnavigation" aria-label="Hauptnavigation">
-        <a href="index.html">Start</a><a href="dienstleistungen.html">Dienstleistungen</a><a href="speisekarte.html" aria-current="page">Speisekarte</a><a href="galerie.html">Galerie</a><a href="ueber-uns.html">Über uns</a><a href="kontakt.html">Kontakt</a>
+        <a href="index.html">Start</a><a href="speisekarte.html" aria-current="page">Speisekarte</a><a href="ueber-uns.html">Über uns</a><a href="kontakt.html">Kontakt</a><a href="dienstleistungen.html">Dienstleistungen</a><a href="galerie.html">Galerie</a>
+        <a class="btn btn-bordeaux" href="index.html#reservieren">Tisch reservieren</a>
       </nav>
     </div>
   </header>
@@ -61,9 +64,9 @@
 <section class="menu-section" id="bevande-getraenke"><h2>BEVANDE – GETRÄNKE</h2><div class="menu-list"><article class="menu-item"><div class="name"><span class="num">070</span>Soda – 0,25L</div><div class="price">2,00</div></article><article class="menu-item"><div class="name"><span class="num">071</span>Soda Himbeere – 0,25L</div><div class="price">2,30</div></article><article class="menu-item"><div class="name"><span class="num">072</span>Apfelsaft, Orangensaft – 0,25L</div><div class="price">3,40</div></article><article class="menu-item"><div class="name"><span class="num">073</span>Apfelsaft, Orangensaft gespritzt – 0,25L</div><div class="price">2,70</div></article><article class="menu-item"><div class="name"><span class="num">074</span>Cola, Pepsi, Eistee, Fanta – 0,33L</div><div class="price">2,80</div></article><article class="menu-item"><div class="name"><span class="num">076</span>Mineralwasser – 0,5L</div><div class="price">2,90</div></article></div></section>
 <section class="menu-section" id="birra"><h2>BIRRA</h2><div class="menu-list"><article class="menu-item"><div class="name"><span class="num">075</span>Bier Ottakringer / Wieselburger – 0,5L</div><div class="price">3,30</div></article><article class="menu-item"><div class="name"><span class="num">077</span>Alkoholfreies Bier – 0,33L</div><div class="price">4,00</div></article></div></section>
         <div class="note"><p>Allergene: A Glutenhaltiges, B Krebstiere, C Ei, D Fisch, E Erdnuss, F Soja, G Milch/Laktose, H Schalenfrüchte, L Sellerie, M Senf, N Sesam, O Sulfite, P Lupinen, R Weichtiere</p><p>Alle Preise in Euro inkl. MwSt. • Alle Gerichte auch zum Mitnehmen</p></div>
-        <div class="actions" style="margin:1.4rem 0 2rem">
-          <a class="btn btn-wine" href="tel:+4315451533">Anrufen</a>
-          <a class="btn btn-outline" href="https://wa.me/436763368510">WhatsApp-Bestellung</a>
+        <div class="actions actions-spaced actions-block">
+          <a class="btn btn-bordeaux" href="tel:+4315451533">Anrufen</a>
+          <a class="btn btn-line" href="https://wa.me/436763368510">WhatsApp-Bestellung</a>
         </div>
         <h2>Speisekarte als Bild</h2>
         <div class="menu-pages">
@@ -103,9 +106,6 @@
           <li><a href="datenschutz.html">Datenschutz</a></li>
         </ul>
       </div>
-    </div>
-    <div class="wrap credit">
-      Bilder bereitgestellt von <a href="https://pexels.com">Pexels</a>
     </div>
   </footer>
   <div class="callbar">

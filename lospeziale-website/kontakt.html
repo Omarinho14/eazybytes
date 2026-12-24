@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Kontakt · Lo Speziale</title>
   <meta name="description" content="Kontakt zu Lo Speziale: Arbeitergasse 39, 1050 Wien, Telefon 01 545 15 33, WhatsApp 0676 336 8510.">
-  <meta name="theme-color" content="#431918">
+  <meta name="theme-color" content="#641F25">
   <meta property="og:locale" content="de_AT">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Lo Speziale Osteria Pizzeria">
@@ -13,6 +13,8 @@
   <meta property="og:description" content="Kontakt zu Lo Speziale: Arbeitergasse 39, 1050 Wien, Telefon 01 545 15 33, WhatsApp 0676 336 8510.">
   <meta property="og:image" content="assets/img/ofen.jpeg">
   <link rel="icon" href="assets/favicon.ico">
+  <link rel="preload" href="assets/fonts/Tinos-Bold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/fonts/Inter-Regular.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="css/styles.css">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Restaurant", "name": "Lo Speziale", "alternateName": "Lo Speziale Osteria Pizzeria", "servesCuisine": ["Italienisch", "Pizza"], "foundingDate": "1988", "telephone": "+43 1 545 15 33", "email": "lo.speziale.osteria1@gmail.com", "url": "https://www.lospezialepizzeria.at/", "image": "assets/logo.jpeg", "address": {"@type": "PostalAddress", "streetAddress": "Arbeitergasse 39", "postalCode": "1050", "addressLocality": "Wien", "addressCountry": "AT"}, "openingHoursSpecification": {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "11:00", "closes": "22:00"}}</script>
 </head>
@@ -31,7 +33,8 @@
         <span></span>
       </button>
       <nav class="site-nav" id="hauptnavigation" aria-label="Hauptnavigation">
-        <a href="index.html">Start</a><a href="dienstleistungen.html">Dienstleistungen</a><a href="speisekarte.html">Speisekarte</a><a href="galerie.html">Galerie</a><a href="ueber-uns.html">Über uns</a><a href="kontakt.html" aria-current="page">Kontakt</a>
+        <a href="index.html">Start</a><a href="speisekarte.html">Speisekarte</a><a href="ueber-uns.html">Über uns</a><a href="kontakt.html" aria-current="page">Kontakt</a><a href="dienstleistungen.html">Dienstleistungen</a><a href="galerie.html">Galerie</a>
+        <a class="btn btn-bordeaux" href="index.html#reservieren">Tisch reservieren</a>
       </nav>
     </div>
   </header>
@@ -45,7 +48,7 @@
     </section>
     <section class="section">
       <div class="wrap contact-layout">
-        <div class="info-grid" style="grid-template-columns:1fr">
+        <div class="info-grid info-grid-stack">
           <article class="info-card">
             <h3>Adresse</h3>
             <p>Arbeitergasse 39, 1050 Wien</p>
@@ -66,17 +69,45 @@
         </div>
         <div>
           <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Arbeitergasse+39%2C+1050+Wien">
-            <strong>Anfahrt</strong>
-            Arbeitergasse 39, 1050 Wien. Öffnen Sie die Route in Google Maps.
+            <img src="assets/img/theke.jpeg" alt="Theke von Lo Speziale" width="1200" height="900" loading="lazy">
+            <span class="map-copy">
+              <strong>Anfahrt</strong>
+              Arbeitergasse 39, 1050 Wien. Öffnen Sie die Route in Google Maps.
+            </span>
           </a>
-          <div class="actions" style="margin-top:1rem">
-            <a class="btn btn-wine" href="tel:+4315451533">Anrufen</a>
-            <a class="btn btn-outline" href="https://wa.me/436763368510">WhatsApp-Bestellung</a>
-            <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&amp;query=Arbeitergasse+39%2C+1050+Wien">Anfahrt</a>
+          <div class="actions actions-spaced">
+            <a class="btn btn-bordeaux" href="tel:+4315451533">Anrufen</a>
+            <a class="btn btn-olive" href="https://wa.me/436763368510">WhatsApp-Bestellung</a>
+            <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=Arbeitergasse+39%2C+1050+Wien">Anfahrt</a>
           </div>
         </div>
       </div>
     </section>
+    
+    <section class="section" id="reservieren">
+      <div class="wrap">
+        <article class="reservation-card">
+          <img src="assets/img/gastraum.jpeg" alt="Gastraum von Lo Speziale" width="1600" height="1200" loading="lazy">
+          <div class="reservation-copy">
+            <p class="eyebrow">Reservierung</p>
+            <h2>Tisch reservieren</h2>
+            <p>Rufen Sie uns an oder schreiben Sie uns auf WhatsApp. Wir reservieren telefonisch oder per Nachricht.</p>
+            <div class="reservation-meta">
+              <span>Telefon <a href="tel:+4315451533">01 545 15 33</a></span>
+              <span>WhatsApp <a href="https://wa.me/436763368510">0676 336 8510</a></span>
+              <span>Arbeitergasse 39, 1050 Wien</span>
+              <span>Montag – Sonntag 11.00 – 22.00 Uhr</span>
+            </div>
+            <div class="actions">
+              <a class="btn btn-bordeaux" href="tel:+4315451533">Anrufen</a>
+              <a class="btn btn-olive" href="https://wa.me/436763368510">WhatsApp</a>
+              <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=Arbeitergasse+39%2C+1050+Wien">Anfahrt</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
 
   </main>
 
@@ -106,9 +137,6 @@
           <li><a href="datenschutz.html">Datenschutz</a></li>
         </ul>
       </div>
-    </div>
-    <div class="wrap credit">
-      Bilder bereitgestellt von <a href="https://pexels.com">Pexels</a>
     </div>
   </footer>
   <div class="callbar">

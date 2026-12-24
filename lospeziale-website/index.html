@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Lo Speziale · Osteria Pizzeria in Wien</title>
   <meta name="description" content="Lo Speziale, Osteria Pizzeria seit 1988. Arbeitergasse 39, 1050 Wien. Holzofenpizza, Mitnehmen und Lieferung.">
-  <meta name="theme-color" content="#431918">
+  <meta name="theme-color" content="#641F25">
   <meta property="og:locale" content="de_AT">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Lo Speziale Osteria Pizzeria">
@@ -13,6 +13,8 @@
   <meta property="og:description" content="Lo Speziale, Osteria Pizzeria seit 1988. Arbeitergasse 39, 1050 Wien. Holzofenpizza, Mitnehmen und Lieferung.">
   <meta property="og:image" content="assets/img/ofen.jpeg">
   <link rel="icon" href="assets/favicon.ico">
+  <link rel="preload" href="assets/fonts/Tinos-Bold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/fonts/Inter-Regular.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="css/styles.css">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Restaurant", "name": "Lo Speziale", "alternateName": "Lo Speziale Osteria Pizzeria", "servesCuisine": ["Italienisch", "Pizza"], "foundingDate": "1988", "telephone": "+43 1 545 15 33", "email": "lo.speziale.osteria1@gmail.com", "url": "https://www.lospezialepizzeria.at/", "image": "assets/logo.jpeg", "address": {"@type": "PostalAddress", "streetAddress": "Arbeitergasse 39", "postalCode": "1050", "addressLocality": "Wien", "addressCountry": "AT"}, "openingHoursSpecification": {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "11:00", "closes": "22:00"}}</script>
 </head>
@@ -31,81 +33,90 @@
         <span></span>
       </button>
       <nav class="site-nav" id="hauptnavigation" aria-label="Hauptnavigation">
-        <a href="index.html" aria-current="page">Start</a><a href="dienstleistungen.html">Dienstleistungen</a><a href="speisekarte.html">Speisekarte</a><a href="galerie.html">Galerie</a><a href="ueber-uns.html">Über uns</a><a href="kontakt.html">Kontakt</a>
+        <a href="index.html" aria-current="page">Start</a><a href="speisekarte.html">Speisekarte</a><a href="ueber-uns.html">Über uns</a><a href="kontakt.html">Kontakt</a><a href="dienstleistungen.html">Dienstleistungen</a><a href="galerie.html">Galerie</a>
+        <a class="btn btn-bordeaux" href="#reservieren">Tisch reservieren</a>
       </nav>
     </div>
   </header>
   <main id="inhalt">
 
-    <section class="hero">
-      <img class="hero-photo" src="assets/img/ofen.jpeg" alt="Holzofen bei Lo Speziale" width="1600" height="1200">
+    <section class="hero-banner">
+      <img class="hero-photo" src="assets/img/pizza-schachtel.jpeg" alt="Pizza von Lo Speziale" width="1600" height="1200">
       <div class="hero-copy">
         <p class="eyebrow">Osteria Pizzeria · seit 1988</p>
-        <h1>Lo Speziale</h1>
-        <p>Traditionelle neapolitanische Pizza im Holzofen. Frische italienische Zutaten, Antipasti, Pasta und Fleischgerichte in der Arbeitergasse 39, 1050 Wien.</p>
+        <h1>Ein Stück Italien in Wien.</h1>
+        <p class="hero-lead">Frisch aus dem Holzofen. Mit Liebe zubereitet.</p>
+        <p>Traditionelle neapolitanische Pizza im Holzofen.</p>
         <p class="hero-facts">
           <span>Arbeitergasse 39, 1050 Wien</span>
           <span>Mo–So 11.00–22.00 Uhr</span>
           <span>01 545 15 33</span>
         </p>
         <div class="actions">
-          <a class="btn btn-primary" href="speisekarte.html">Speisekarte</a>
-          <a class="btn btn-ghost" href="tel:+4315451533">Anrufen</a>
-          <a class="btn btn-ghost" href="https://wa.me/436763368510">WhatsApp-Bestellung</a>
-          <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Arbeitergasse+39%2C+1050+Wien">Anfahrt</a>
+          <a class="btn btn-cream" href="speisekarte.html">Speisekarte ansehen</a>
+          <a class="btn btn-bordeaux" href="#reservieren">Tisch reservieren</a>
+          <a class="btn btn-outline hero-secondary" href="tel:+4315451533">Anrufen</a>
+          <a class="btn btn-outline hero-secondary" href="https://wa.me/436763368510">WhatsApp-Bestellung</a>
         </div>
       </div>
     </section>
-    <section class="section">
+    <section class="section" id="kueche">
       <div class="wrap">
-        <h2>Aus dem Holzofen</h2>
-        <p class="lead">In unserer Pizzeria bereiten wir frische, knusprige Pizzen mit hochwertigen Zutaten und viel Liebe zum Detail zu. Unser Fokus liegt auf traditionellen Rezepten, die wir mit kreativen Variationen ergänzen.</p>
-        <div class="photo-strip" style="margin-top:1.4rem">
-          <img src="assets/img/pizza-schachtel.jpeg" alt="Pizza von Lo Speziale" width="1200" height="900" loading="lazy">
-          <img src="assets/img/steinofen-pizza.jpeg" alt="Pizza vor dem Ofen" width="1200" height="800" loading="lazy">
-          <img src="assets/img/gastraum.jpeg" alt="Gastraum von Lo Speziale" width="1200" height="900" loading="lazy">
+        <div class="section-head">
+          <h2>Aus unserer Küche</h2>
+          <span class="rule" aria-hidden="true"></span>
+        </div>
+        <div class="dish-grid">
+          <article class="card-dish"><img src="assets/img/pizza-schachtel.jpeg" alt="Pizza von Lo Speziale" width="1200" height="900" loading="lazy"><div class="body"><h3>Pizza</h3><p>Traditionelle neapolitanische Pizza im Holzofen.</p></div></article>
+          <article class="card-dish card-dish-caprese"><img src="assets/img/galerie-06.jpeg" alt="Caprese bei Lo Speziale" width="1200" height="900" loading="lazy"><div class="body"><h3>Caprese</h3><p>Mozzarella di Bufala, Tomaten, Basilikum, Olivenöl</p><p class="price">11,50 €</p></div></article>
+          <article class="card-dish card-dish-oven"><img src="assets/img/galerie-19.jpeg" alt="Pizza im Holzofen von Lo Speziale" width="1200" height="900" loading="lazy"><div class="body"><h3>Holzofen</h3><p>Jede Pizza wird mit Sorgfalt im heißen Ofen gebacken.</p></div></article>
+        </div>
+        <p class="menu-strip">Auf der Speisekarte unter anderem: <strong>101 Margherita — 10,00 €</strong>, <strong>026 Spaghetti all’ Pomodoro — 11,00 €</strong> und <strong>002 Caprese — 11,50 €</strong>. Wir haben auch diverse Antipasti, Pasta und verschiedene Fleischsorten. <a href="speisekarte.html">Zur Speisekarte</a></p>
+      </div>
+    </section>
+    <section class="passion" id="leidenschaft">
+      <div class="passion-copy">
+        <p class="eyebrow">Seit 1988</p>
+        <h2>Mit Leidenschaft gebacken</h2>
+        <p>In unserer Pizzeria bereiten wir frische, knusprige Pizzen mit hochwertigen Zutaten und viel Liebe zum Detail zu.</p>
+        <p>Sie wurde 1988 gegründet. Wir verarbeiten frische italienische Zutaten und bieten eine traditionelle neapolitanische Pizza im Holzofen an.</p>
+        <p>Unsere Pizzeria steht für knusprigen, handgemachten Pizzateig, frische Zutaten und authentischen Geschmack wie in Italien.</p>
+        <p>Gerne bieten wir auch Bestellungen zum Mitnehmen und einen Lieferservice an.</p>
+        <div class="actions actions-spaced">
+          <a class="btn btn-cream" href="ueber-uns.html">Über uns</a>
+          <a class="btn btn-outline" href="dienstleistungen.html">Dienstleistungen</a>
         </div>
       </div>
+      <div class="passion-photos">
+        <img src="assets/img/galerie-33.jpeg" alt="Feuer im Holzofen bei Lo Speziale" width="1600" height="1200" loading="lazy">
+        <img src="assets/img/galerie-08.jpeg" alt="Pizzaiolo am Holzofen von Lo Speziale" width="1600" height="1200" loading="lazy">
+      </div>
     </section>
-    <section class="section" style="padding-top:0">
-      <div class="wrap grid-3">
-        <article class="card">
-          <img src="assets/img/ofen.jpeg" alt="Holzofen" loading="lazy">
-          <div class="body">
-            <h3>Holzofen und Steinofenpizza</h3>
-            <p>Wir bieten eine traditionelle neapolitanische Pizza im Holzofen an. Steinofenpizza mit knusprigem Rand.</p>
-          </div>
-        </article>
-        <article class="card">
-          <img src="assets/img/spaghetti.jpeg" alt="Spaghetti" loading="lazy">
-          <div class="body">
-            <h3>Antipasti, Pasta und Fleisch</h3>
-            <p>Wir haben auch diverse Antipasti, Pasta und verschiedene Fleischsorten.</p>
-          </div>
-        </article>
-        <article class="card">
-          <img src="assets/img/pizzaiolo.jpeg" alt="Küche" loading="lazy">
-          <div class="body">
-            <h3>Mitnehmen und Lieferung</h3>
-            <p>Gerne bieten wir Bestellungen zum Mitnehmen und einen Lieferservice an. Abholung direkt bei uns.</p>
+    
+    <section class="section" id="reservieren">
+      <div class="wrap">
+        <article class="reservation-card">
+          <img src="assets/img/gastraum.jpeg" alt="Gastraum von Lo Speziale" width="1600" height="1200" loading="lazy">
+          <div class="reservation-copy">
+            <p class="eyebrow">Reservierung</p>
+            <h2>Tisch reservieren</h2>
+            <p>Rufen Sie uns an oder schreiben Sie uns auf WhatsApp. Wir reservieren telefonisch oder per Nachricht.</p>
+            <div class="reservation-meta">
+              <span>Telefon <a href="tel:+4315451533">01 545 15 33</a></span>
+              <span>WhatsApp <a href="https://wa.me/436763368510">0676 336 8510</a></span>
+              <span>Arbeitergasse 39, 1050 Wien</span>
+              <span>Montag – Sonntag 11.00 – 22.00 Uhr</span>
+            </div>
+            <div class="actions">
+              <a class="btn btn-bordeaux" href="tel:+4315451533">Anrufen</a>
+              <a class="btn btn-olive" href="https://wa.me/436763368510">WhatsApp</a>
+              <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=Arbeitergasse+39%2C+1050+Wien">Anfahrt</a>
+            </div>
           </div>
         </article>
       </div>
     </section>
-    <section class="section band">
-      <div class="wrap feature-row">
-        <div>
-          <h2>Bestellen oder vorbeikommen</h2>
-          <p class="lead">Rufen Sie uns an oder schreiben Sie uns auf WhatsApp.</p>
-          <div class="actions" style="margin-top:1.1rem">
-            <a class="btn btn-primary" href="tel:+4315451533">Anrufen</a>
-            <a class="btn btn-ghost" href="https://wa.me/436763368510">WhatsApp-Bestellung</a>
-            <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Arbeitergasse+39%2C+1050+Wien">Anfahrt</a>
-          </div>
-        </div>
-        <img src="assets/img/theke.jpeg" alt="Theke im Lokal" loading="lazy">
-      </div>
-    </section>
+
 
   </main>
 
@@ -135,9 +146,6 @@
           <li><a href="datenschutz.html">Datenschutz</a></li>
         </ul>
       </div>
-    </div>
-    <div class="wrap credit">
-      Bilder bereitgestellt von <a href="https://pexels.com">Pexels</a>
     </div>
   </footer>
   <div class="callbar">
