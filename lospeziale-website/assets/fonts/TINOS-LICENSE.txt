@@ -1,0 +1,6 @@
+Tinos
+Copyright 2010 Google Inc. All Rights Reserved.
+Tinos is a trademark of Google Inc.
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+https://scripts.sil.org/OFL
